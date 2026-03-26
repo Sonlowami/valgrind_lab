@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/valg_lab.dir/src/ulowami/implementation.cpp.o CMakeFiles/valg_lab.dir/src/ulowami/main.cpp.o -o /mnt/c/Users/uwilo/Carnegie-Mellon/04630-DSA/labs/valgrind/bin/valg_lab 

@@ -1,0 +1,3 @@
+/mnt/c/Users/uwilo/Carnegie-Mellon/04630-DSA/labs/valgrind/build/CMakeFiles/valg_lab.dir
+/mnt/c/Users/uwilo/Carnegie-Mellon/04630-DSA/labs/valgrind/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/uwilo/Carnegie-Mellon/04630-DSA/labs/valgrind/build/CMakeFiles/rebuild_cache.dir
